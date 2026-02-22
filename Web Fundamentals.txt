@@ -1,0 +1,140 @@
+<!--
+
+---
+
+## 🌐 Big Picture First (REST Flow)
+
+Imagine the **internet as a restaurant** 🍽️
+
+* **Client** → You (the customer)
+* **Server** → The kitchen
+* **HTTP** → The waiter carrying messages
+* **REST** → The rules for *how* you ask for food and *how* it’s delivered
+
+---
+
+## 🗓️ Day 1: Client vs Server
+
+### Client
+
+* The thing that **asks for data**
+* Examples: browser, mobile app
+* “Hey, I want this page / data”
+
+### Server
+
+* The thing that **stores and sends data**
+* Powerful computer on the internet
+* “Okay, here you go”
+
+📌 Client **requests**, Server **responds**
+
+---
+
+## 🗓️ Day 2: HTTP / HTTPS
+
+### HTTP
+
+* The language client & server use to talk
+* Messages go as plain text ❌ (not safe)
+
+### HTTPS
+
+* Same thing, but **locked & encrypted** 🔒
+* Keeps passwords & data safe
+
+📌 HTTPS = HTTP + Security
+(Always use HTTPS!)
+
+---
+
+## 🗓️ Day 3: GET / POST
+
+### GET
+
+* Used to **get data**
+* Doesn’t change anything on the server
+* Example:
+  👉 Open Instagram feed
+
+### POST
+
+* Used to **send new data**
+* Creates something new
+* Example:
+  👉 Create account / post a comment
+
+📌 GET = read
+📌 POST = create
+
+---
+
+## 🗓️ Day 4: PUT / PATCH / DELETE
+
+These are about **changing data**
+
+### PUT
+
+* Replace **entire data**
+* Example:
+  👉 Update full profile
+
+### PATCH
+
+* Change **only one part**
+* Example:
+  👉 Change username only
+
+### DELETE
+
+* Remove data
+* Example:
+  👉 Delete a post
+
+📌 PUT = full update
+📌 PATCH = small update
+📌 DELETE = remove
+
+---
+
+## 🗓️ Day 5: Status Codes
+
+These are **server replies**
+
+### 200 – OK ✅
+
+Everything worked
+
+### 201 – Created 🎉
+
+Something new was made
+
+### 400 – Bad Request ❌
+
+You sent wrong data
+
+### 401 – Unauthorized 🔐
+
+Not logged in
+
+### 404 – Not Found 👀
+
+Page/data doesn’t exist
+
+### 500 – Server Error 💥
+
+Server messed up
+
+📌 Codes tell you **what happened**
+
+---
+
+## 🔁 REST Flow (All Together)
+
+1. Client sends request (GET/POST/etc)
+2. Request goes via HTTP/HTTPS
+3. Server processes it
+4. Server sends response + status code
+5. Client shows result to user
+
+ -->

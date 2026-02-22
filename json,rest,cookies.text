@@ -1,0 +1,188 @@
+
+
+---
+
+# 🌍 Big Picture (before days start)
+
+Think of **Client ↔ Server** like this:
+
+* Client (browser / app) → *asks*
+* Server (Django) → *responds*
+* REST → rules of asking
+* Endpoint → exact door
+* JSON → message format
+* Cookies/Sessions → memory
+* Authentication → who you are
+
+---
+
+## 🗓️ Day 1: REST API Concept
+
+### REST کیا ہے؟
+
+REST = **rules** for communication
+
+Simple line:
+
+> Client data مانگتا ہے یا بھیجتا ہے، server rules follow کر کے جواب دیتا ہے
+
+REST میں:
+
+* Clear URLs
+* HTTP methods
+* No confusion
+
+Example mindset:
+
+```text id="d1rest"
+GET    → data lena
+POST   → data bhejna
+PUT    → data update
+DELETE → data delete
+```
+
+📌 REST = discipline + clarity
+
+---
+
+## 🗓️ Day 2: Endpoints
+
+### Endpoint کیا ہے؟
+
+Endpoint = **specific address on server**
+
+Like:
+
+```text id="d2endpoint"
+/login
+/users
+/posts/5
+```
+
+So:
+
+* `/login` → login ka kaam
+* `/users` → users ka data
+* `/posts/5` → post number 5
+
+📌 Endpoint = “server ka darwaza”
+
+---
+
+## 🗓️ Day 3: JSON
+
+### JSON کیا ہے؟
+
+JSON = **data bhejne ka format**
+
+Example:
+
+```json id="d3json"
+{
+  "username": "ali",
+  "age": 22
+}
+```
+
+Why JSON?
+
+* Easy
+* Language-free
+* Web standard
+
+📌 Client ↔ Server **JSON mein baat** karte hain
+
+---
+
+## 🗓️ Day 4: Cookies & Sessions
+
+### Cookie کیا ہے؟
+
+* Browser mein choti si memory
+* Server jo deta hai, browser save karta ہے
+
+Example:
+
+```text id="cookie"
+session_id = xyz123
+```
+
+---
+
+### Session کیا ہے؟
+
+* Server-side memory
+* User ka login record
+
+Flow:
+
+1. User login
+2. Server session banata
+3. Session ID cookie mein
+4. Har request ke sath cookie
+
+📌 Cookie → browser
+📌 Session → server
+
+---
+
+## 🗓️ Day 5: Authentication Flow
+
+Authentication = **“Tum kaun ho?”**
+
+### Simple login flow:
+
+1. User form fill karta
+2. POST request jati
+3. Server verify karta
+4. Session create hota
+5. Cookie set hoti
+
+Next request:
+
+* Cookie jati
+* Server pehchan leta
+
+📌 Login ek dafa, access baar baar
+
+---
+
+## 🔁 Weekend: Complete Flow Diagram (practice)
+
+```text id="weekendflow"
+User
+ │
+ │  GET /login
+ ▼
+Server
+ │
+ │  POST /login (JSON data)
+ ▼
+Server
+ │  session create
+ │  cookie set
+ ▼
+Browser
+ │
+ │  GET /profile + cookie
+ ▼
+Server
+ │  user verified
+ ▼
+Response (JSON / Page)
+```
+
+---
+
+## 🧠 Weekend Revision (5 golden lines)
+
+* REST → rules
+* Endpoint → address
+* JSON → data format
+* Cookie → browser memory
+* Session → server memory
+
+---
+
+
+
